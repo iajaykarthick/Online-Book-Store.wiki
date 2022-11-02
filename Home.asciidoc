@@ -1,0 +1,1 @@
+A Book Store application which lets the customers to search, view and buy different books of different genres with just few clicks from any device which has the browser and the Internet access. 
